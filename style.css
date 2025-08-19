@@ -1,0 +1,164 @@
+/* Base Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+body {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  min-height: 100vh;
+  background: #f5faf9;
+  color: #333;
+}
+
+/* Sidebar */
+aside {
+  background: #00796b; /* teal */
+  color: white;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+aside h2 {
+  margin-bottom: 2rem;
+  font-size: 1.4rem;
+}
+aside nav a {
+  display: block;
+  margin: 0.8rem 0;
+  padding: 0.5rem;
+  text-decoration: none;
+  color: white;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+aside nav a:hover,
+aside nav a:focus-visible {
+  background: rgba(255,255,255,0.2);
+  outline: none;
+}
+
+/* Header */
+header {
+  grid-column: 2 / 3;
+  background: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 1rem;
+}
+header .notification {
+  margin-right: 1rem;
+  font-size: 1.2rem;
+  color: #00796b;
+}
+
+/* Main Content */
+main {
+  grid-column: 2 / 3;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 1.5rem;
+}
+
+/* Health Metric Cards */
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover,
+.card:focus-within {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+.card i {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #00796b;
+}
+.card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+.card p {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Section Wrappers */
+section {
+  grid-column: 1 / -1;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+section h2 {
+  margin-bottom: 1rem;
+  color: #00796b;
+  font-size: 1.2rem;
+}
+
+/* Appointments Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+th {
+  background: #e0f2f1; /* light teal */
+  color: #00796b;
+}
+
+/* Prescription List */
+.prescription ul {
+  list-style: none;
+}
+.prescription li {
+  padding: 0.8rem;
+  border-bottom: 1px solid #eee;
+}
+
+/* Patient Profile */
+.profile p {
+  margin: 0.5rem 0;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+  aside {
+    flex-direction: row;
+    gap: 0.5rem;
+    overflow-x: auto;
+  }
+  aside h2 {
+    display: none;
+  }
+  header {
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthTrack – Patient Wellness Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside>
+    <h2>HealthTrack</h2>
+    <nav>
+      <a href="#"><i class="fa fa-home"></i> Overview</a>
+      <a href="#"><i class="fa fa-calendar"></i> Appointments</a>
+      <a href="#"><i class="fa fa-pills"></i> Prescriptions</a>
+      <a href="#"><i class="fa fa-file-medical"></i> Reports</a>
+      <a href="#"><i class="fa fa-cog"></i> Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Header -->
+  <header>
+    <i class="fa fa-bell notification" aria-label="Notifications"></i>
+    <span>John Doe</span>
+    <img src="https://i.pravatar.cc/40" alt="Profile picture of John Doe">
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Health Cards -->
+    <article class="card" aria-label="Heart Rate">
+      <i class="fa fa-heartbeat" aria-hidden="true"></i>
+      <h3>Heart Rate</h3>
+      <p>78 bpm</p>
+    </article>
+    <article class="card" aria-label="Blood Pressure">
+      <i class="fa fa-tachometer-alt" aria-hidden="true"></i>
+      <h3>Blood Pressure</h3>
+      <p>120/80 mmHg</p>
+    </article>
+    <article class="card" aria-label="Oxygen Level">
+      <i class="fa fa-lungs" aria-hidden="true"></i>
+      <h3>Oxygen Level</h3>
+      <p>98%</p>
+    </article>
+    <article class="card" aria-label="BMI">
+      <i class="fa fa-weight" aria-hidden="true"></i>
+      <h3>BMI</h3>
+      <p>22.5</p>
+    </article>
+
+    <!-- Appointments -->
+    <section aria-labelledby="appointments-heading">
+      <h2 id="appointments-heading">Appointments</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Date</th>
+            <th scope="col">Doctor</th>
+            <th scope="col">Department</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>20 Aug 2025</td>
+            <td>Dr. Smith</td>
+            <td>Cardiology</td>
+            <td>Upcoming</td>
+          </tr>
+          <tr>
+            <td>10 Aug 2025</td>
+            <td>Dr. Taylor</td>
+            <td>Dermatology</td>
+            <td>Completed</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Prescriptions -->
+    <section class="prescription" aria-labelledby="prescriptions-heading">
+      <h2 id="prescriptions-heading">Prescriptions</h2>
+      <ul>
+        <li>Amoxicillin – 500mg – Dr. Lee – 7 days</li>
+        <li>Paracetamol – 650mg – Dr. Brown – 5 days</li>
+        <li>Vitamin D – 1 tab – Dr. Clark – 30 days</li>
+      </ul>
+    </section>
+
+    <!-- Patient Profile -->
+    <section class="profile" aria-labelledby="profile-heading">
+      <h2 id="profile-heading">Patient Profile</h2>
+      <p><strong>Name:</strong> John Doe</p>
+      <p><strong>Age:</strong> 29</p>
+      <p><strong>Gender:</strong> Male</p>
+      <p><strong>Email:</strong> john.doe@example.com</p>
+      <p><strong>Phone:</strong> +91 9876543210</p>
+      <p><strong>Doctor Assigned:</strong> Dr. Smith</p>
+    </section>
+  </main>
+</body>
+</html>
